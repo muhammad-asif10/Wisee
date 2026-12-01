@@ -9,7 +9,7 @@ from wifi_monitor import get_wifi_info
 # ==============================
 
 root = tk.Tk()
-root.title("WiseeX")
+root.title("Wisee")
 root.geometry("800x400")
 root.minsize(800, 450)
 root.configure(bg="#101827")
